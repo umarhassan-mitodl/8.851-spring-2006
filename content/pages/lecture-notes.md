@@ -2,8 +2,6 @@
 content_type: page
 description: The lecture notes section includes detailed lectures on Soft-Collinear
   Effective Theory.
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Lecture Notes
 ocw_type: CourseSection
@@ -119,28 +117,28 @@ The links below are to abstracts of the corresponding scientific papers.
 References
 ----------
 
-\[1\] Bauer, C. W., S. Fleming, and M. Luke (University of Toronto). "[Summing Sudakov logarithms in B -> X\_s + gamma in effective field theory](http://de.arxiv.org/abs/hep-ph/0005275)." _Physics Review_ D63 (2001): 014006.
+\[1\] Bauer, C. W., S. Fleming, and M. Luke (University of Toronto). "{{% resource_link "c24631d4-a5fd-4bfc-accf-a3d6e76f48b8" "Summing Sudakov logarithms in B -> X\_s + gamma in effective field theory" %}}." _Physics Review_ D63 (2001): 014006.
 
-\[2\] Bauer, Christian W., Sean Fleming, Dan Pirjol, and Iain W. Stewart. "[An effective field theory for collinear and soft gluons: heavy to light decays](http://de.arxiv.org/abs/hep-ph/0011336)." _Physical Review_ D63 (2001): 114020.
+\[2\] Bauer, Christian W., Sean Fleming, Dan Pirjol, and Iain W. Stewart. "{{% resource_link "8d759cf7-57a0-42e9-90ce-628d82fd6c19" "An effective field theory for collinear and soft gluons: heavy to light decays" %}}." _Physical Review_ D63 (2001): 114020.
 
-\[3\] Bauer, Christian W., and Iain W. Stewart. "[Invariant Operators in Collinear Effective Theory](http://de.arxiv.org/abs/hep-ph/0107001)." _Physics Letters_ B516 (2001): 134.
+\[3\] Bauer, Christian W., and Iain W. Stewart. "{{% resource_link "53045cda-c4ba-4c40-85ad-c8b9a6d67461" "Invariant Operators in Collinear Effective Theory" %}}." _Physics Letters_ B516 (2001): 134.
 
-\[4\] Bauer, Christian W., Dan Pirjol, and Iain W. Stewart. "[Soft-Collinear Factorization in Effective Field Theory](http://de.arxiv.org/abs/hep-ph/0109045)." _Physical Review_ D65 (2002): 054022.
+\[4\] Bauer, Christian W., Dan Pirjol, and Iain W. Stewart. "{{% resource_link "de125d6c-e9c5-40af-9ebe-8be37ee9a686" "Soft-Collinear Factorization in Effective Field Theory" %}}." _Physical Review_ D65 (2002): 054022.
 
-\[5\] Bauer, Christian W., Dan Pirjol, and Iain W. Stewart. "[Power Counting in the Soft-Collinear Effective Theory](http://de.arxiv.org/abs/hep-ph/0205289)." _Physical Review_ D66 (2002): 054005.
+\[5\] Bauer, Christian W., Dan Pirjol, and Iain W. Stewart. "{{% resource_link "cfab78a8-e013-4443-bd75-566d8208da37" "Power Counting in the Soft-Collinear Effective Theory" %}}." _Physical Review_ D66 (2002): 054005.
 
-\[6\] Manohar, Aneesh V., Thomas Mehen, Dan Pirjol, and Iain W. Stewart. "[Reparameterization Invariance for Collinear Operators](http://de.arxiv.org/abs/hep-ph/0204229)." _Physics Letters_ B539 (2002): 59.
+\[6\] Manohar, Aneesh V., Thomas Mehen, Dan Pirjol, and Iain W. Stewart. "{{% resource_link "ffcec94e-588c-4e57-bb95-f782ce564903" "Reparameterization Invariance for Collinear Operators" %}}." _Physics Letters_ B539 (2002): 59.
 
-\[7\] Bauer, Christian W., Dan Pirjol, and Iain W. Stewart. "[On Power Suppressed Operators and Gauge Invariance in SCET](http://de.arxiv.org/abs/hep-ph/0303156)." _Physical Review_ D68 (2003): 034021.
+\[7\] Bauer, Christian W., Dan Pirjol, and Iain W. Stewart. "{{% resource_link "24856414-5589-4798-832e-ced1bbef74fe" "On Power Suppressed Operators and Gauge Invariance in SCET" %}}." _Physical Review_ D68 (2003): 034021.
 
-\[8\] Bauer, Christian W., Sean Fleming, Dan Pirjol, Ira Z. Rothstein, and Iain W. Stewart. "[Hard Scattering Factorization from Effective Field Theory](http://de.arxiv.org/abs/hep-ph/0202088)." _Physical Review_ D66 (2002): 014017.
+\[8\] Bauer, Christian W., Sean Fleming, Dan Pirjol, Ira Z. Rothstein, and Iain W. Stewart. "{{% resource_link "07b002a8-b381-444c-ba34-dd51059c0905" "Hard Scattering Factorization from Effective Field Theory" %}}." _Physical Review_ D66 (2002): 014017.
 
-\[9\] Bauer, Christian W., Dan Pirjol, and Iain W. Stewart. "[A proof of factorization for B -> D pi](http://de.arxiv.org/abs/hep-ph/0107002)." _Physical Review Letters_ 87 (2001): 201806.
+\[9\] Bauer, Christian W., Dan Pirjol, and Iain W. Stewart. "{{% resource_link "e1c2ff44-aadf-433f-b089-21bc6299cfc8" "A proof of factorization for B -> D pi" %}}." _Physical Review Letters_ 87 (2001): 201806.
 
-\[10\] Manohar, Aneesh V., and Iain W. Stewart. "[The Zero-Bin and Mode Factorization in Quantum Field Theory](http://de.arxiv.org/abs/hep-ph/0605001)." 2006.
+\[10\] Manohar, Aneesh V., and Iain W. Stewart. "{{% resource_link "42d1f4b0-a347-4e57-928c-7becc9380843" "The Zero-Bin and Mode Factorization in Quantum Field Theory" %}}." 2006.
 
-\[11\] Bauer, Christian W., Aneesh V. Manohar, and Mark B. Wise. "[Enhanced nonperturbative effects in jet distributions](http://de.arxiv.org/abs/hep-ph/0212255)." _Physical Review Letters_ 91 (2003): 122001.
+\[11\] Bauer, Christian W., Aneesh V. Manohar, and Mark B. Wise. "{{% resource_link "d4695995-1bfc-4fbb-8035-eebb190fae8f" "Enhanced nonperturbative effects in jet distributions" %}}." _Physical Review Letters_ 91 (2003): 122001.
 
 \[12\] Sterman, George. _An Introduction to Quantum Field Theory_. New York, NY: Cambridge University Press, 1993. ISBN: 9780521322584 (hardback), 9780521311328 (pbk.).
 
-Lee, Christopher, and George Sterman. "[Universality of Nonperturbative Effects in Event Shapes](http://de.arxiv.org/abs/hep-ph/0603066)." 2006.
+Lee, Christopher, and George Sterman. "{{% resource_link "e691afd8-e13a-46f4-bb59-529526a3d327" "Universality of Nonperturbative Effects in Event Shapes" %}}." 2006.

@@ -5,8 +5,6 @@ description: 'This file contains exercise based on the topic: Field Redefinition
 file: /courses/8-851-strong-interactions-effective-field-theories-of-qcd-spring-2006/b7c476182f5bbf3666b3ea71d0f19864_homework2.pdf
 file_size: 54087
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Assignments
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

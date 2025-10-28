@@ -5,8 +5,6 @@ description: 'This file contains notes for the topics: Power Counting Formulae, 
 file: /courses/8-851-strong-interactions-effective-field-theories-of-qcd-spring-2006/80100e657542809878829737e0264a01_scet6.pdf
 file_size: 221829
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Lecture Notes
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/
